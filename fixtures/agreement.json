@@ -9,7 +9,11 @@
       "office-7"
     ],
     "revision": 1,
-    "minimumCents": 18000
+    "minimumCents": 18000,
+    "usageFeeCents": {
+      "电视剧": 2600
+    },
+    "overtimePerMinute": 67
   },
   {
     "id": "AG-2",
@@ -22,7 +26,12 @@
       "office-7"
     ],
     "revision": 1,
-    "minimumCents": 17500
+    "minimumCents": 17500,
+    "usageFeeCents": {
+      "电视剧": 2600,
+      "宣传片": 1800
+    },
+    "overtimePerMinute": 64
   },
   {
     "id": "AG-1r",
@@ -35,6 +44,11 @@
       "office-7"
     ],
     "revision": 2,
-    "minimumCents": 20500
+    "minimumCents": 20500,
+    "usageFeeCents": {
+      "电视剧": 2600,
+      "宣传片": 4100
+    },
+    "overtimePerMinute": 67
   }
 ]
