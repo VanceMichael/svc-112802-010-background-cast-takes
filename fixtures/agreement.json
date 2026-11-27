@@ -1,0 +1,40 @@
+[
+  {
+    "id": "AG-1",
+    "person": "CAST-7",
+    "scope": [
+      "电视剧"
+    ],
+    "forScenes": [
+      "office-7"
+    ],
+    "revision": 1,
+    "minimumCents": 18000
+  },
+  {
+    "id": "AG-2",
+    "person": "CAST-8",
+    "scope": [
+      "电视剧",
+      "宣传片"
+    ],
+    "forScenes": [
+      "office-7"
+    ],
+    "revision": 1,
+    "minimumCents": 17500
+  },
+  {
+    "id": "AG-1r",
+    "person": "CAST-7",
+    "scope": [
+      "电视剧",
+      "宣传片"
+    ],
+    "forScenes": [
+      "office-7"
+    ],
+    "revision": 2,
+    "minimumCents": 20500
+  }
+]

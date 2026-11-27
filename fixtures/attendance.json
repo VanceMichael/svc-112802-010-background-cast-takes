@@ -1,0 +1,23 @@
+[
+  {
+    "id": "AT-8",
+    "workRef": "CALL-A",
+    "person": "CAST-7",
+    "kind": "签入",
+    "signedAt": "2026-12-05T18:20+08:00"
+  },
+  {
+    "id": "AT-9",
+    "workRef": "CALL-A",
+    "person": "CAST-7",
+    "kind": "签出",
+    "signedAt": "2026-12-06T01:20+08:00"
+  },
+  {
+    "id": "AT-10",
+    "workRef": "CALL-B",
+    "person": "CAST-7",
+    "kind": "到场等候",
+    "signedAt": "2026-12-06T00:10+08:00"
+  }
+]

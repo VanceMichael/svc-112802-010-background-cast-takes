@@ -1,0 +1,43 @@
+[
+  {
+    "id": "TK-7",
+    "scene": "office-7",
+    "appears": [
+      "CAST-7",
+      "CAST-8"
+    ],
+    "selectedSeconds": 12,
+    "state": "选用"
+  },
+  {
+    "id": "TK-7R",
+    "scene": "office-7",
+    "appears": [
+      "CAST-8"
+    ],
+    "selectedSeconds": 10,
+    "state": "重拍替换",
+    "replaces": "TK-7"
+  },
+  {
+    "id": "TK-8",
+    "scene": "office-7",
+    "appears": [
+      "CAST-7"
+    ],
+    "selectedSeconds": 6,
+    "state": "拍摄"
+  },
+  {
+    "id": "TK-P",
+    "scene": "office-7",
+    "appears": [
+      "CAST-7"
+    ],
+    "selectedSeconds": 6,
+    "state": "宣传片已送版",
+    "references": [
+      "TK-8"
+    ]
+  }
+]

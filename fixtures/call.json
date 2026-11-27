@@ -1,0 +1,16 @@
+[
+  {
+    "id": "CALL-A",
+    "scene": "office-7",
+    "dayClass": "夜班",
+    "plannedMinutes": 240,
+    "group": "agent-p"
+  },
+  {
+    "id": "CALL-B",
+    "scene": "office-7",
+    "dayClass": "补拍",
+    "plannedMinutes": 100,
+    "group": "agent-q"
+  }
+]
